@@ -195,7 +195,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <i class="${iconClass} lc-logo-icon" style="color: ${dotColor};"></i>
                     <div>
                         <h4 class="lc-header-title"><span class="status-dot" style="background: ${dotColor}; box-shadow: 0 0 8px ${dotColor};"></span> Real-time Solved<br>${progressTitle}</h4>
-                        <a href="${url}" target="_blank" class="lc-profile-link">${linkText}</a>
+                        
                     </div>
                 </div>
                 <div class="lc-total-box">
